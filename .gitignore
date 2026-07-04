@@ -1,0 +1,8 @@
+# STM32CubeIDE Ignore Listesi
+Debug/
+Release/
+.metadata/
+.extSettings/
+*.launch
+*.su
+*.user
